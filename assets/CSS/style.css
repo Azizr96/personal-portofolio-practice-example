@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins&display=swap');
+
+
+:root {
+  --egg-blue: #a4c2d1; 
+  --light-grey: #dbdcde;
+  --mid-blue:#1f7798;
+  --dark-blue: #184f63;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--egg-blue);
+}
+
+.navbar{
+  position: sticky; 
+  top: 0;
+  width: 100%; 
+  z-index: 1000;
+}
+
+#hero {
+  background: url(../images/background.webp);
+  background-size: cover;
+  background-color: var(--light-grey);
+  padding: 5% 7%;
+  min-height: 500px;
+  background-position: 50% 70%;
+}
+
+h1,h2 {
+  font-family: "DM Serif Display", serif;
+  color: var(--dark-blue);
+}
+
+/* About section */
+
+#about {
+  background-color: white;
+}
+
+#portfolio{
+  background-color:var(--light-grey);
+}
+
+#contact {
+  background-color: white;
+}
