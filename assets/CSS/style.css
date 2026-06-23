@@ -45,10 +45,34 @@ h1,h2 {
   background-color: white;
 }
 
+/* portfolio section */
 #portfolio{
   background-color:var(--light-grey);
 }
 
+#portfolio .card-title {
+  color: var(--mid-blue);
+  font-size: 1.2rem;
+
+}
+
+#portfolio .btn-outline-secondary:hover {
+background-color: var(--mid-blue);
+}
+
+#portfolio .card-text {
+  min-height: 120px;
+}
+/* contact section */
 #contact {
   background-color: white;
 }
+/* media queries for XL */
+
+@media screen and (min-width: 1200px) {
+
+    #portfolio .card-text {
+      min-height: auto;
+    }
+}
+  
