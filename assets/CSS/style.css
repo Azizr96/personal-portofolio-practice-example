@@ -22,6 +22,16 @@ body {
 .sharp-corners * {
   border-radius: 0;
 }
+
+.btn-style {
+  background-color: var(--mid-blue);
+  border: var(--mid-blue);
+}
+
+.btn-style:hover {
+  background-color: #1d6d8a;
+  border: #1d6d8a;
+}
 /* custom styles */
 
 /* navbar */
